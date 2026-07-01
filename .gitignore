@@ -32,6 +32,7 @@ pyvenv.cfg
 *.log
 *.env
 .env.*
+India_runs_data_and_ai_challenge/candidates.jsonl
 
 # Editor directories and files
 .vscode/*
