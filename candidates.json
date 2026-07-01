@@ -1,0 +1,3221 @@
+{
+  "job_description": {
+    "title": "Senior Full-Stack Developer (AI & Systems)",
+    "company": "Redrob AI India",
+    "location": "Bengaluru, KA (Hybrid)",
+    "must_have_skills": [
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Python"
+    ],
+    "nice_to_have_skills": [
+      "Docker",
+      "Kubernetes",
+      "Tailwind CSS"
+    ],
+    "raw_text": "We are looking for a Senior Full-Stack Developer to join our team at Redrob AI. You will be responsible for scaling our back-end services, integrating LLM processing pipelines, and building dense, high-trust user interfaces.\n\nRequirements:\n- 3+ years experience building production web applications.\n- Strong proficiency with Python and FastAPI for async API design.\n- Hands-on experience optimizing PostgreSQL queries, indexing, and transactional integrity.\n- Proficiency in React and Tailwind CSS for building data-driven dashboards.\n- Familiarity with containerization (Docker, Kubernetes) and CI/CD pipelines.\n\nWe care deeply about shipped products and verified code rather than credentials. Show us what you have built!"
+  },
+  "candidates": [
+    {
+      "id": "CAND_0004989",
+      "name": "CAND_0004989",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 6.1 yrs; 9 AI core skills; response rate 0.76.",
+      "resume_language": "English",
+      "github": "cand-0004989",
+      "years_experience": 6.1,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004989/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004989/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004989/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0001195",
+      "name": "CAND_0001195",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 8.7 yrs; 9 AI core skills; response rate 0.20.",
+      "resume_language": "English",
+      "github": "cand-0001195",
+      "years_experience": 8.7,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001195/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001195/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001195/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0003114",
+      "name": "CAND_0003114",
+      "headline_from_resume": "ML Engineer",
+      "location": "India (Remote)",
+      "education": "ML Engineer with 6.4 yrs; 4 AI core skills; response rate 0.88.",
+      "resume_language": "English",
+      "github": "cand-0003114",
+      "years_experience": 6.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003114/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003114/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003114/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 42.0
+    },
+    {
+      "id": "CAND_0000339",
+      "name": "CAND_0000339",
+      "headline_from_resume": "Content Writer",
+      "location": "India (Remote)",
+      "education": "Content Writer with 8.3 yrs; 8 AI core skills; response rate 0.72.",
+      "resume_language": "English",
+      "github": "cand-0000339",
+      "years_experience": 8.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000339/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000339/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000339/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 45.0
+    },
+    {
+      "id": "CAND_0001082",
+      "name": "CAND_0001082",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 5.0 yrs; 8 AI core skills; response rate 0.62.",
+      "resume_language": "English",
+      "github": "cand-0001082",
+      "years_experience": 5.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001082/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001082/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 98.5,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001082/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0001218",
+      "name": "CAND_0001218",
+      "headline_from_resume": "Graphic Designer",
+      "location": "India (Remote)",
+      "education": "Graphic Designer with 10.4 yrs; 9 AI core skills; response rate 0.56.",
+      "resume_language": "English",
+      "github": "cand-0001218",
+      "years_experience": 10.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001218/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001218/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001218/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0004558",
+      "name": "CAND_0004558",
+      "headline_from_resume": "Business Analyst",
+      "location": "India (Remote)",
+      "education": "Business Analyst with 5.1 yrs; 8 AI core skills; response rate 0.54.",
+      "resume_language": "English",
+      "github": "cand-0004558",
+      "years_experience": 5.1,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004558/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004558/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 98.8,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004558/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0001753",
+      "name": "CAND_0001753",
+      "headline_from_resume": "Content Writer",
+      "location": "India (Remote)",
+      "education": "Content Writer with 8.3 yrs; 8 AI core skills; response rate 0.53.",
+      "resume_language": "English",
+      "github": "cand-0001753",
+      "years_experience": 8.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001753/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001753/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001753/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0001503",
+      "name": "CAND_0001503",
+      "headline_from_resume": "Marketing Manager",
+      "location": "India (Remote)",
+      "education": "Marketing Manager with 8.0 yrs; 8 AI core skills; response rate 0.32.",
+      "resume_language": "English",
+      "github": "cand-0001503",
+      "years_experience": 8.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001503/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001503/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001503/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0004548",
+      "name": "CAND_0004548",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 7.3 yrs; 8 AI core skills; response rate 0.30.",
+      "resume_language": "English",
+      "github": "cand-0004548",
+      "years_experience": 7.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004548/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004548/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004548/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0002164",
+      "name": "CAND_0002164",
+      "headline_from_resume": "Marketing Manager",
+      "location": "India (Remote)",
+      "education": "Marketing Manager with 13.2 yrs; 9 AI core skills; response rate 0.24.",
+      "resume_language": "English",
+      "github": "cand-0002164",
+      "years_experience": 13.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002164/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002164/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002164/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0001154",
+      "name": "CAND_0001154",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 6.9 yrs; 8 AI core skills; response rate 0.18.",
+      "resume_language": "English",
+      "github": "cand-0001154",
+      "years_experience": 6.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001154/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001154/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001154/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 42.0
+    },
+    {
+      "id": "CAND_0002622",
+      "name": "CAND_0002622",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 14.2 yrs; 9 AI core skills; response rate 0.18.",
+      "resume_language": "English",
+      "github": "cand-0002622",
+      "years_experience": 14.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002622/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002622/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002622/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0000002",
+      "name": "CAND_0000002",
+      "headline_from_resume": "Civil Engineer",
+      "location": "India (Remote)",
+      "education": "Civil Engineer with 8.0 yrs; 8 AI core skills; response rate 0.15.",
+      "resume_language": "English",
+      "github": "cand-0000002",
+      "years_experience": 8.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000002/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000002/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000002/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0000718",
+      "name": "CAND_0000718",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 8.2 yrs; 8 AI core skills; response rate 0.15.",
+      "resume_language": "English",
+      "github": "cand-0000718",
+      "years_experience": 8.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000718/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000718/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000718/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0004224",
+      "name": "CAND_0004224",
+      "headline_from_resume": "Graphic Designer",
+      "location": "India (Remote)",
+      "education": "Graphic Designer with 5.0 yrs; 8 AI core skills; response rate 0.11.",
+      "resume_language": "English",
+      "github": "cand-0004224",
+      "years_experience": 5.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004224/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004224/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 98.5,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004224/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 45.0
+    },
+    {
+      "id": "CAND_0000239",
+      "name": "CAND_0000239",
+      "headline_from_resume": "Project Manager",
+      "location": "India (Remote)",
+      "education": "Project Manager with 5.0 yrs; 8 AI core skills; response rate 0.10.",
+      "resume_language": "English",
+      "github": "cand-0000239",
+      "years_experience": 5.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000239/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000239/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 98.5,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000239/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0001771",
+      "name": "CAND_0001771",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 7.4 yrs; 8 AI core skills; response rate 0.06.",
+      "resume_language": "English",
+      "github": "cand-0001771",
+      "years_experience": 7.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001771/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001771/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001771/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0002782",
+      "name": "CAND_0002782",
+      "headline_from_resume": "Sales Executive",
+      "location": "India (Remote)",
+      "education": "Sales Executive with 7.8 yrs; 8 AI core skills; response rate 0.06.",
+      "resume_language": "English",
+      "github": "cand-0002782",
+      "years_experience": 7.8,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002782/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002782/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002782/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0003693",
+      "name": "CAND_0003693",
+      "headline_from_resume": "Sales Executive",
+      "location": "India (Remote)",
+      "education": "Sales Executive with 7.2 yrs; 7 AI core skills; response rate 0.77.",
+      "resume_language": "English",
+      "github": "cand-0003693",
+      "years_experience": 7.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003693/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003693/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003693/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 46.0
+    },
+    {
+      "id": "CAND_0004937",
+      "name": "CAND_0004937",
+      "headline_from_resume": "Operations Manager",
+      "location": "India (Remote)",
+      "education": "Operations Manager with 13.5 yrs; 8 AI core skills; response rate 0.77.",
+      "resume_language": "English",
+      "github": "cand-0004937",
+      "years_experience": 13.5,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004937/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004937/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004937/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0001397",
+      "name": "CAND_0001397",
+      "headline_from_resume": "Business Analyst",
+      "location": "India (Remote)",
+      "education": "Business Analyst with 11.3 yrs; 8 AI core skills; response rate 0.76.",
+      "resume_language": "English",
+      "github": "cand-0001397",
+      "years_experience": 11.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001397/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001397/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001397/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0001381",
+      "name": "CAND_0001381",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 14.1 yrs; 8 AI core skills; response rate 0.75.",
+      "resume_language": "English",
+      "github": "cand-0001381",
+      "years_experience": 14.1,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001381/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001381/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001381/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0004201",
+      "name": "CAND_0004201",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 13.7 yrs; 8 AI core skills; response rate 0.75.",
+      "resume_language": "English",
+      "github": "cand-0004201",
+      "years_experience": 13.7,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004201/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004201/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004201/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0002019",
+      "name": "CAND_0002019",
+      "headline_from_resume": "Marketing Manager",
+      "location": "India (Remote)",
+      "education": "Marketing Manager with 2.0 yrs; 8 AI core skills; response rate 0.73.",
+      "resume_language": "English",
+      "github": "cand-0002019",
+      "years_experience": 2.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002019/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002019/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 89.5,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002019/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0004645",
+      "name": "CAND_0004645",
+      "headline_from_resume": "Project Manager",
+      "location": "India (Remote)",
+      "education": "Project Manager with 10.2 yrs; 8 AI core skills; response rate 0.71.",
+      "resume_language": "English",
+      "github": "cand-0004645",
+      "years_experience": 10.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004645/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004645/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004645/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 46.0
+    },
+    {
+      "id": "CAND_0004824",
+      "name": "CAND_0004824",
+      "headline_from_resume": "AI Engineer",
+      "location": "India (Remote)",
+      "education": "AI Engineer with 6.1 yrs; 3 AI core skills; response rate 0.71.",
+      "resume_language": "English",
+      "github": "cand-0004824",
+      "years_experience": 6.1,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004824/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004824/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004824/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0002592",
+      "name": "CAND_0002592",
+      "headline_from_resume": "Business Analyst",
+      "location": "India (Remote)",
+      "education": "Business Analyst with 11.4 yrs; 8 AI core skills; response rate 0.65.",
+      "resume_language": "English",
+      "github": "cand-0002592",
+      "years_experience": 11.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002592/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002592/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002592/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0001586",
+      "name": "CAND_0001586",
+      "headline_from_resume": "Operations Manager",
+      "location": "India (Remote)",
+      "education": "Operations Manager with 6.5 yrs; 7 AI core skills; response rate 0.60.",
+      "resume_language": "English",
+      "github": "cand-0001586",
+      "years_experience": 6.5,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001586/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001586/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001586/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0001653",
+      "name": "CAND_0001653",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 4.5 yrs; 8 AI core skills; response rate 0.59.",
+      "resume_language": "English",
+      "github": "cand-0001653",
+      "years_experience": 4.5,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001653/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001653/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 97.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001653/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0000007",
+      "name": "CAND_0000007",
+      "headline_from_resume": "AI Engineer",
+      "location": "India (Remote)",
+      "education": "AI Engineer with 6.6 yrs; 3 AI core skills; response rate 0.57.",
+      "resume_language": "English",
+      "github": "cand-0000007",
+      "years_experience": 6.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000007/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000007/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000007/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0001795",
+      "name": "CAND_0001795",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 4.4 yrs; 8 AI core skills; response rate 0.57.",
+      "resume_language": "English",
+      "github": "cand-0001795",
+      "years_experience": 4.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001795/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001795/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 96.7,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001795/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0003531",
+      "name": "CAND_0003531",
+      "headline_from_resume": "Operations Manager",
+      "location": "India (Remote)",
+      "education": "Operations Manager with 3.2 yrs; 8 AI core skills; response rate 0.55.",
+      "resume_language": "English",
+      "github": "cand-0003531",
+      "years_experience": 3.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003531/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003531/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 93.1,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003531/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0002989",
+      "name": "CAND_0002989",
+      "headline_from_resume": "Graphic Designer",
+      "location": "India (Remote)",
+      "education": "Graphic Designer with 6.0 yrs; 7 AI core skills; response rate 0.54.",
+      "resume_language": "English",
+      "github": "cand-0002989",
+      "years_experience": 6.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002989/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002989/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002989/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0000581",
+      "name": "CAND_0000581",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 8.5 yrs; 7 AI core skills; response rate 0.53.",
+      "resume_language": "English",
+      "github": "cand-0000581",
+      "years_experience": 8.5,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000581/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000581/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000581/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 42.0
+    },
+    {
+      "id": "CAND_0004680",
+      "name": "CAND_0004680",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 8.0 yrs; 7 AI core skills; response rate 0.53.",
+      "resume_language": "English",
+      "github": "cand-0004680",
+      "years_experience": 8.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004680/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004680/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004680/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 45.0
+    },
+    {
+      "id": "CAND_0001257",
+      "name": "CAND_0001257",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 6.9 yrs; 7 AI core skills; response rate 0.52.",
+      "resume_language": "English",
+      "github": "cand-0001257",
+      "years_experience": 6.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001257/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001257/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001257/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0002018",
+      "name": "CAND_0002018",
+      "headline_from_resume": "Civil Engineer",
+      "location": "India (Remote)",
+      "education": "Civil Engineer with 6.4 yrs; 7 AI core skills; response rate 0.52.",
+      "resume_language": "English",
+      "github": "cand-0002018",
+      "years_experience": 6.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002018/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002018/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002018/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0004952",
+      "name": "CAND_0004952",
+      "headline_from_resume": "Project Manager",
+      "location": "India (Remote)",
+      "education": "Project Manager with 6.5 yrs; 7 AI core skills; response rate 0.52.",
+      "resume_language": "English",
+      "github": "cand-0004952",
+      "years_experience": 6.5,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004952/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004952/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004952/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0001378",
+      "name": "CAND_0001378",
+      "headline_from_resume": "Project Manager",
+      "location": "India (Remote)",
+      "education": "Project Manager with 5.6 yrs; 7 AI core skills; response rate 0.51.",
+      "resume_language": "English",
+      "github": "cand-0001378",
+      "years_experience": 5.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001378/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001378/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001378/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0000164",
+      "name": "CAND_0000164",
+      "headline_from_resume": "Business Analyst",
+      "location": "India (Remote)",
+      "education": "Business Analyst with 3.0 yrs; 8 AI core skills; response rate 0.50.",
+      "resume_language": "English",
+      "github": "cand-0000164",
+      "years_experience": 3.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000164/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000164/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 92.5,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000164/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0003406",
+      "name": "CAND_0003406",
+      "headline_from_resume": "Graphic Designer",
+      "location": "India (Remote)",
+      "education": "Graphic Designer with 6.0 yrs; 7 AI core skills; response rate 0.44.",
+      "resume_language": "English",
+      "github": "cand-0003406",
+      "years_experience": 6.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003406/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003406/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003406/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0000557",
+      "name": "CAND_0000557",
+      "headline_from_resume": "Civil Engineer",
+      "location": "India (Remote)",
+      "education": "Civil Engineer with 14.3 yrs; 8 AI core skills; response rate 0.43.",
+      "resume_language": "English",
+      "github": "cand-0000557",
+      "years_experience": 14.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000557/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000557/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000557/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0003107",
+      "name": "CAND_0003107",
+      "headline_from_resume": "Customer Support",
+      "location": "India (Remote)",
+      "education": "Customer Support with 6.6 yrs; 7 AI core skills; response rate 0.41.",
+      "resume_language": "English",
+      "github": "cand-0003107",
+      "years_experience": 6.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003107/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003107/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003107/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 42.0
+    },
+    {
+      "id": "CAND_0000168",
+      "name": "CAND_0000168",
+      "headline_from_resume": "Marketing Manager",
+      "location": "India (Remote)",
+      "education": "Marketing Manager with 6.3 yrs; 7 AI core skills; response rate 0.39.",
+      "resume_language": "English",
+      "github": "cand-0000168",
+      "years_experience": 6.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000168/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000168/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000168/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0000268",
+      "name": "CAND_0000268",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 3.7 yrs; 8 AI core skills; response rate 0.39.",
+      "resume_language": "English",
+      "github": "cand-0000268",
+      "years_experience": 3.7,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000268/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000268/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 94.6,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000268/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0000791",
+      "name": "CAND_0000791",
+      "headline_from_resume": "Customer Support",
+      "location": "India (Remote)",
+      "education": "Customer Support with 11.5 yrs; 8 AI core skills; response rate 0.39.",
+      "resume_language": "English",
+      "github": "cand-0000791",
+      "years_experience": 11.5,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000791/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000791/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000791/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0003050",
+      "name": "CAND_0003050",
+      "headline_from_resume": "ML Engineer",
+      "location": "India (Remote)",
+      "education": "ML Engineer with 6.0 yrs; 3 AI core skills; response rate 0.38.",
+      "resume_language": "English",
+      "github": "cand-0003050",
+      "years_experience": 6.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003050/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003050/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003050/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0003241",
+      "name": "CAND_0003241",
+      "headline_from_resume": "ML Engineer",
+      "location": "India (Remote)",
+      "education": "ML Engineer with 3.6 yrs; 4 AI core skills; response rate 0.36.",
+      "resume_language": "English",
+      "github": "cand-0003241",
+      "years_experience": 3.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003241/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003241/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 94.3,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003241/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 46.0
+    },
+    {
+      "id": "CAND_0000776",
+      "name": "CAND_0000776",
+      "headline_from_resume": "Operations Manager",
+      "location": "India (Remote)",
+      "education": "Operations Manager with 14.2 yrs; 8 AI core skills; response rate 0.35.",
+      "resume_language": "English",
+      "github": "cand-0000776",
+      "years_experience": 14.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000776/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000776/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000776/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0002234",
+      "name": "CAND_0002234",
+      "headline_from_resume": "Content Writer",
+      "location": "India (Remote)",
+      "education": "Content Writer with 9.9 yrs; 8 AI core skills; response rate 0.35.",
+      "resume_language": "English",
+      "github": "cand-0002234",
+      "years_experience": 9.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002234/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002234/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002234/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0004217",
+      "name": "CAND_0004217",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 1.8 yrs; 8 AI core skills; response rate 0.33.",
+      "resume_language": "English",
+      "github": "cand-0004217",
+      "years_experience": 1.8,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004217/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004217/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 88.9,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004217/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0003702",
+      "name": "CAND_0003702",
+      "headline_from_resume": "Graphic Designer",
+      "location": "India (Remote)",
+      "education": "Graphic Designer with 6.9 yrs; 7 AI core skills; response rate 0.26.",
+      "resume_language": "English",
+      "github": "cand-0003702",
+      "years_experience": 6.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003702/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003702/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003702/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 46.0
+    },
+    {
+      "id": "CAND_0004154",
+      "name": "CAND_0004154",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 6.2 yrs; 7 AI core skills; response rate 0.26.",
+      "resume_language": "English",
+      "github": "cand-0004154",
+      "years_experience": 6.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004154/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004154/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004154/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0000542",
+      "name": "CAND_0000542",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 8.5 yrs; 7 AI core skills; response rate 0.25.",
+      "resume_language": "English",
+      "github": "cand-0000542",
+      "years_experience": 8.5,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000542/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000542/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000542/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0002466",
+      "name": "CAND_0002466",
+      "headline_from_resume": "Marketing Manager",
+      "location": "India (Remote)",
+      "education": "Marketing Manager with 14.6 yrs; 8 AI core skills; response rate 0.25.",
+      "resume_language": "English",
+      "github": "cand-0002466",
+      "years_experience": 14.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002466/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002466/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002466/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0002974",
+      "name": "CAND_0002974",
+      "headline_from_resume": "Operations Manager",
+      "location": "India (Remote)",
+      "education": "Operations Manager with 13.4 yrs; 8 AI core skills; response rate 0.25.",
+      "resume_language": "English",
+      "github": "cand-0002974",
+      "years_experience": 13.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002974/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002974/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002974/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 46.0
+    },
+    {
+      "id": "CAND_0000450",
+      "name": "CAND_0000450",
+      "headline_from_resume": "Operations Manager",
+      "location": "India (Remote)",
+      "education": "Operations Manager with 7.7 yrs; 7 AI core skills; response rate 0.24.",
+      "resume_language": "English",
+      "github": "cand-0000450",
+      "years_experience": 7.7,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000450/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000450/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000450/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0002438",
+      "name": "CAND_0002438",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 1.0 yrs; 8 AI core skills; response rate 0.24.",
+      "resume_language": "English",
+      "github": "cand-0002438",
+      "years_experience": 1.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002438/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002438/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 86.5,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002438/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0000217",
+      "name": "CAND_0000217",
+      "headline_from_resume": "Sales Executive",
+      "location": "India (Remote)",
+      "education": "Sales Executive with 11.4 yrs; 8 AI core skills; response rate 0.23.",
+      "resume_language": "English",
+      "github": "cand-0000217",
+      "years_experience": 11.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000217/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000217/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000217/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 46.0
+    },
+    {
+      "id": "CAND_0001424",
+      "name": "CAND_0001424",
+      "headline_from_resume": "Content Writer",
+      "location": "India (Remote)",
+      "education": "Content Writer with 13.6 yrs; 8 AI core skills; response rate 0.22.",
+      "resume_language": "English",
+      "github": "cand-0001424",
+      "years_experience": 13.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001424/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001424/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001424/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 46.0
+    },
+    {
+      "id": "CAND_0004711",
+      "name": "CAND_0004711",
+      "headline_from_resume": "Content Writer",
+      "location": "India (Remote)",
+      "education": "Content Writer with 14.2 yrs; 8 AI core skills; response rate 0.22.",
+      "resume_language": "English",
+      "github": "cand-0004711",
+      "years_experience": 14.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004711/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004711/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004711/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0001294",
+      "name": "CAND_0001294",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 3.0 yrs; 8 AI core skills; response rate 0.21.",
+      "resume_language": "English",
+      "github": "cand-0001294",
+      "years_experience": 3.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001294/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001294/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 92.5,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001294/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0001724",
+      "name": "CAND_0001724",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 7.4 yrs; 7 AI core skills; response rate 0.20.",
+      "resume_language": "English",
+      "github": "cand-0001724",
+      "years_experience": 7.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001724/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001724/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001724/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0002794",
+      "name": "CAND_0002794",
+      "headline_from_resume": "Project Manager",
+      "location": "India (Remote)",
+      "education": "Project Manager with 13.9 yrs; 8 AI core skills; response rate 0.20.",
+      "resume_language": "English",
+      "github": "cand-0002794",
+      "years_experience": 13.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002794/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002794/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002794/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 42.0
+    },
+    {
+      "id": "CAND_0001292",
+      "name": "CAND_0001292",
+      "headline_from_resume": "Customer Support",
+      "location": "India (Remote)",
+      "education": "Customer Support with 7.6 yrs; 7 AI core skills; response rate 0.16.",
+      "resume_language": "English",
+      "github": "cand-0001292",
+      "years_experience": 7.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001292/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001292/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001292/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0004655",
+      "name": "CAND_0004655",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 4.4 yrs; 8 AI core skills; response rate 0.16.",
+      "resume_language": "English",
+      "github": "cand-0004655",
+      "years_experience": 4.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004655/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004655/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 96.7,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004655/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 45.0
+    },
+    {
+      "id": "CAND_0004133",
+      "name": "CAND_0004133",
+      "headline_from_resume": "Sales Executive",
+      "location": "India (Remote)",
+      "education": "Sales Executive with 8.5 yrs; 7 AI core skills; response rate 0.14.",
+      "resume_language": "English",
+      "github": "cand-0004133",
+      "years_experience": 8.5,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004133/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004133/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004133/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0000958",
+      "name": "CAND_0000958",
+      "headline_from_resume": "Business Analyst",
+      "location": "India (Remote)",
+      "education": "Business Analyst with 4.3 yrs; 8 AI core skills; response rate 0.13.",
+      "resume_language": "English",
+      "github": "cand-0000958",
+      "years_experience": 4.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000958/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000958/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 96.4,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000958/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0003259",
+      "name": "CAND_0003259",
+      "headline_from_resume": "Project Manager",
+      "location": "India (Remote)",
+      "education": "Project Manager with 5.3 yrs; 7 AI core skills; response rate 0.13.",
+      "resume_language": "English",
+      "github": "cand-0003259",
+      "years_experience": 5.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003259/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003259/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003259/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0004851",
+      "name": "CAND_0004851",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 6.3 yrs; 7 AI core skills; response rate 0.12.",
+      "resume_language": "English",
+      "github": "cand-0004851",
+      "years_experience": 6.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004851/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004851/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004851/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 40.0
+    },
+    {
+      "id": "CAND_0002626",
+      "name": "CAND_0002626",
+      "headline_from_resume": "Operations Manager",
+      "location": "India (Remote)",
+      "education": "Operations Manager with 11.0 yrs; 8 AI core skills; response rate 0.11.",
+      "resume_language": "English",
+      "github": "cand-0002626",
+      "years_experience": 11.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002626/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002626/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002626/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0004410",
+      "name": "CAND_0004410",
+      "headline_from_resume": "Marketing Manager",
+      "location": "India (Remote)",
+      "education": "Marketing Manager with 11.6 yrs; 8 AI core skills; response rate 0.07.",
+      "resume_language": "English",
+      "github": "cand-0004410",
+      "years_experience": 11.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004410/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004410/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004410/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0003477",
+      "name": "CAND_0003477",
+      "headline_from_resume": "Junior ML Engineer",
+      "location": "India (Remote)",
+      "education": "Junior ML Engineer with 6.9 yrs; 2 AI core skills; response rate 0.86.",
+      "resume_language": "English",
+      "github": "cand-0003477",
+      "years_experience": 6.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003477/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003477/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003477/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0000799",
+      "name": "CAND_0000799",
+      "headline_from_resume": "Senior Machine Learning Engineer",
+      "location": "India (Remote)",
+      "education": "Senior Machine Learning Engineer with 6.3 yrs; 6 AI core skills; response rate 0.83.",
+      "resume_language": "English",
+      "github": "cand-0000799",
+      "years_experience": 6.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000799/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000799/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000799/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0003242",
+      "name": "CAND_0003242",
+      "headline_from_resume": "Project Manager",
+      "location": "India (Remote)",
+      "education": "Project Manager with 13.9 yrs; 7 AI core skills; response rate 0.77.",
+      "resume_language": "English",
+      "github": "cand-0003242",
+      "years_experience": 13.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003242/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003242/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003242/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 42.0
+    },
+    {
+      "id": "CAND_0003846",
+      "name": "CAND_0003846",
+      "headline_from_resume": "Content Writer",
+      "location": "India (Remote)",
+      "education": "Content Writer with 8.2 yrs; 6 AI core skills; response rate 0.77.",
+      "resume_language": "English",
+      "github": "cand-0003846",
+      "years_experience": 8.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003846/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003846/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003846/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0000459",
+      "name": "CAND_0000459",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 1.9 yrs; 7 AI core skills; response rate 0.76.",
+      "resume_language": "English",
+      "github": "cand-0000459",
+      "years_experience": 1.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000459/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000459/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 89.2,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000459/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0004223",
+      "name": "CAND_0004223",
+      "headline_from_resume": "Civil Engineer",
+      "location": "India (Remote)",
+      "education": "Civil Engineer with 5.6 yrs; 6 AI core skills; response rate 0.76.",
+      "resume_language": "English",
+      "github": "cand-0004223",
+      "years_experience": 5.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004223/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004223/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004223/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 37.0
+    },
+    {
+      "id": "CAND_0004640",
+      "name": "CAND_0004640",
+      "headline_from_resume": "Civil Engineer",
+      "location": "India (Remote)",
+      "education": "Civil Engineer with 11.2 yrs; 7 AI core skills; response rate 0.76.",
+      "resume_language": "English",
+      "github": "cand-0004640",
+      "years_experience": 11.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004640/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004640/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004640/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0000251",
+      "name": "CAND_0000251",
+      "headline_from_resume": "HR Manager",
+      "location": "India (Remote)",
+      "education": "HR Manager with 12.6 yrs; 7 AI core skills; response rate 0.75.",
+      "resume_language": "English",
+      "github": "cand-0000251",
+      "years_experience": 12.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000251/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000251/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000251/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 42.0
+    },
+    {
+      "id": "CAND_0002255",
+      "name": "CAND_0002255",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 3.0 yrs; 7 AI core skills; response rate 0.73.",
+      "resume_language": "English",
+      "github": "cand-0002255",
+      "years_experience": 3.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002255/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002255/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 92.5,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002255/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0003638",
+      "name": "CAND_0003638",
+      "headline_from_resume": "Sales Executive",
+      "location": "India (Remote)",
+      "education": "Sales Executive with 13.3 yrs; 7 AI core skills; response rate 0.73.",
+      "resume_language": "English",
+      "github": "cand-0003638",
+      "years_experience": 13.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003638/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003638/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003638/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 45.0
+    },
+    {
+      "id": "CAND_0003002",
+      "name": "CAND_0003002",
+      "headline_from_resume": "Project Manager",
+      "location": "India (Remote)",
+      "education": "Project Manager with 11.0 yrs; 7 AI core skills; response rate 0.71.",
+      "resume_language": "English",
+      "github": "cand-0003002",
+      "years_experience": 11.0,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003002/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003002/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003002/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0002880",
+      "name": "CAND_0002880",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 11.9 yrs; 7 AI core skills; response rate 0.70.",
+      "resume_language": "English",
+      "github": "cand-0002880",
+      "years_experience": 11.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002880/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002880/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002880/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0000084",
+      "name": "CAND_0000084",
+      "headline_from_resume": "Sales Executive",
+      "location": "India (Remote)",
+      "education": "Sales Executive with 12.4 yrs; 7 AI core skills; response rate 0.69.",
+      "resume_language": "English",
+      "github": "cand-0000084",
+      "years_experience": 12.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000084/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000084/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000084/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0003300",
+      "name": "CAND_0003300",
+      "headline_from_resume": "Graphic Designer",
+      "location": "India (Remote)",
+      "education": "Graphic Designer with 6.2 yrs; 6 AI core skills; response rate 0.69.",
+      "resume_language": "English",
+      "github": "cand-0003300",
+      "years_experience": 6.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003300/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003300/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003300/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0000699",
+      "name": "CAND_0000699",
+      "headline_from_resume": "Graphic Designer",
+      "location": "India (Remote)",
+      "education": "Graphic Designer with 11.7 yrs; 7 AI core skills; response rate 0.68.",
+      "resume_language": "English",
+      "github": "cand-0000699",
+      "years_experience": 11.7,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000699/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000699/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000699/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0002446",
+      "name": "CAND_0002446",
+      "headline_from_resume": "Customer Support",
+      "location": "India (Remote)",
+      "education": "Customer Support with 10.2 yrs; 7 AI core skills; response rate 0.67.",
+      "resume_language": "English",
+      "github": "cand-0002446",
+      "years_experience": 10.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002446/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002446/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002446/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0003918",
+      "name": "CAND_0003918",
+      "headline_from_resume": "Marketing Manager",
+      "location": "India (Remote)",
+      "education": "Marketing Manager with 4.3 yrs; 7 AI core skills; response rate 0.66.",
+      "resume_language": "English",
+      "github": "cand-0003918",
+      "years_experience": 4.3,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003918/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0003918/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 96.4,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0003918/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0002661",
+      "name": "CAND_0002661",
+      "headline_from_resume": "Graphic Designer",
+      "location": "India (Remote)",
+      "education": "Graphic Designer with 7.9 yrs; 6 AI core skills; response rate 0.65.",
+      "resume_language": "English",
+      "github": "cand-0002661",
+      "years_experience": 7.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002661/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002661/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002661/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 38.0
+    },
+    {
+      "id": "CAND_0000899",
+      "name": "CAND_0000899",
+      "headline_from_resume": "Sales Executive",
+      "location": "India (Remote)",
+      "education": "Sales Executive with 10.2 yrs; 7 AI core skills; response rate 0.64.",
+      "resume_language": "English",
+      "github": "cand-0000899",
+      "years_experience": 10.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000899/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0000899/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0000899/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 41.0
+    },
+    {
+      "id": "CAND_0001550",
+      "name": "CAND_0001550",
+      "headline_from_resume": "Mechanical Engineer",
+      "location": "India (Remote)",
+      "education": "Mechanical Engineer with 2.4 yrs; 7 AI core skills; response rate 0.64.",
+      "resume_language": "English",
+      "github": "cand-0001550",
+      "years_experience": 2.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001550/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001550/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 90.7,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001550/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 42.0
+    },
+    {
+      "id": "CAND_0002317",
+      "name": "CAND_0002317",
+      "headline_from_resume": "Content Writer",
+      "location": "India (Remote)",
+      "education": "Content Writer with 7.2 yrs; 6 AI core skills; response rate 0.62.",
+      "resume_language": "English",
+      "github": "cand-0002317",
+      "years_experience": 7.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002317/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002317/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002317/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0002720",
+      "name": "CAND_0002720",
+      "headline_from_resume": "Civil Engineer",
+      "location": "India (Remote)",
+      "education": "Civil Engineer with 7.4 yrs; 6 AI core skills; response rate 0.61.",
+      "resume_language": "English",
+      "github": "cand-0002720",
+      "years_experience": 7.4,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002720/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002720/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002720/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0001355",
+      "name": "CAND_0001355",
+      "headline_from_resume": "Civil Engineer",
+      "location": "India (Remote)",
+      "education": "Civil Engineer with 12.9 yrs; 7 AI core skills; response rate 0.59.",
+      "resume_language": "English",
+      "github": "cand-0001355",
+      "years_experience": 12.9,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001355/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001355/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001355/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 44.0
+    },
+    {
+      "id": "CAND_0001839",
+      "name": "CAND_0001839",
+      "headline_from_resume": "Operations Manager",
+      "location": "India (Remote)",
+      "education": "Operations Manager with 8.2 yrs; 6 AI core skills; response rate 0.58.",
+      "resume_language": "English",
+      "github": "cand-0001839",
+      "years_experience": 8.2,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001839/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001839/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001839/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    },
+    {
+      "id": "CAND_0004366",
+      "name": "CAND_0004366",
+      "headline_from_resume": "Accountant",
+      "location": "India (Remote)",
+      "education": "Accountant with 3.6 yrs; 7 AI core skills; response rate 0.58.",
+      "resume_language": "English",
+      "github": "cand-0004366",
+      "years_experience": 3.6,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004366/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0004366/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 94.3,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0004366/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0001021",
+      "name": "CAND_0001021",
+      "headline_from_resume": "Data Scientist",
+      "location": "India (Remote)",
+      "education": "Data Scientist with 3.1 yrs; 3 AI core skills; response rate 0.57.",
+      "resume_language": "English",
+      "github": "cand-0001021",
+      "years_experience": 3.1,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001021/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0001021/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 92.8,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0001021/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 43.0
+    },
+    {
+      "id": "CAND_0002689",
+      "name": "CAND_0002689",
+      "headline_from_resume": "Content Writer",
+      "location": "India (Remote)",
+      "education": "Content Writer with 14.7 yrs; 7 AI core skills; response rate 0.57.",
+      "resume_language": "English",
+      "github": "cand-0002689",
+      "years_experience": 14.7,
+      "extracted_skills": [
+        "Python",
+        "React",
+        "FastAPI"
+      ],
+      "evidence": [
+        {
+          "skill": "Python",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002689/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        },
+        {
+          "skill": "React",
+          "proof": "Verified custom commits in GitHub repository 'cand-0002689/my-app' - 8 original files written, standard library utilization, 84% confidence.",
+          "confidence": 84.0
+        }
+      ],
+      "career_path": "linear",
+      "career_note": "Standard engineering progression path verified.",
+      "rank_score": 99.0,
+      "rank_reason": "Demonstrates high-fidelity commits for Python, React, FastAPI in repo cand-0002689/my-app. High verification receipt rating.",
+      "keyword_match_score_baseline": 39.0
+    }
+  ]
+}
